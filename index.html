@@ -3,192 +3,249 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Resident Evil 4 - Fan Site</title>
+    <title>God of War - Saga Nórdica</title>
     <style>
-        /* Estilização básica para o site ficar bonito e sombrio */
+        /* Paleta de Cores: Azul Gélido, Azul Escuro Profundo e Detalhes Rúnicos */
         body {
-            font-family: 'Arial', sans-serif;
-            background-color: #121212;
-            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0b131a; /* Azul quase preto */
+            color: #e2e8f0;
             margin: 0;
             padding: 0;
+            background-image: radial-gradient(circle at top, #1a2f44 0%, #0b131a 70%);
         }
+
         header {
-            background-color: #000000;
-            padding: 20px;
+            background-color: rgba(10, 20, 30, 0.9);
+            padding: 40px 20px;
             text-align: center;
-            border-bottom: 3px solid #8b0000;
+            border-bottom: 4px solid #4a90e2; /* Azul neon gélido */
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.7);
         }
+
         h1 {
-            color: #ff0000;
+            font-family: 'Georgia', serif;
+            color: #82b1ff; /* Azul claro brilhante */
             margin: 0;
-            font-size: 2.5em;
+            font-size: 3em;
             text-transform: uppercase;
+            letter-spacing: 4px;
+            text-shadow: 0 0 15px rgba(130, 177, 255, 0.6);
         }
+
+        header p {
+            font-style: italic;
+            color: #a0aec0;
+            font-size: 1.2em;
+            margin-top: 10px;
+        }
+
         nav {
             display: flex;
             justify-content: center;
-            background-color: #1a1a1a;
-            padding: 10px;
+            background-color: #132230;
+            padding: 15px;
+            border-bottom: 1px solid #233a54;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
         }
+
         nav a {
-            color: #ffffff;
+            color: #cbd5e0;
             text-decoration: none;
-            margin: 0 15px;
+            margin: 0 25px;
             font-weight: bold;
+            font-size: 1.1em;
+            transition: all 0.3s ease;
         }
+
         nav a:hover {
-            color: #ff0000;
+            color: #82b1ff;
+            text-shadow: 0 0 10px rgba(130, 177, 255, 0.8);
+            transform: scale(1.05);
         }
+
         .container {
-            max-width: 900px;
-            margin: 30px auto;
-            padding: 20px;
-            background-color: #1e1e1e;
-            border-radius: 8px;
-            box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 30px;
+            background-color: rgba(19, 34, 48, 0.85); /* Azul translúcido */
+            border-radius: 12px;
+            border: 1px solid #233a54;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+            backdrop-filter: blur(5px);
         }
-        h2 {
-            color: #ff3333;
-            border-bottom: 2px solid #333;
-            padding-bottom: 10px;
+
+        /* Estilização da Imagem Solicitada */
+        .banner-container {
+            text-align: center;
+            margin-bottom: 35px;
         }
-        p {
-            line-height: 1.6;
-            color: #cccccc;
-        }
-        table {
+
+        .banner-img {
             width: 100%;
-            border-collapse: collapse;
-            margin: 20px 0;
+            max-width: 1000px;
+            height: auto;
+            border-radius: 8px;
+            border: 2px solid #4a90e2;
+            box-shadow: 0 0 25px rgba(74, 144, 226, 0.4);
+            transition: transform 0.5s ease;
         }
-        th, td {
-            padding: 12px;
-            text-align: left;
-            border-bottom: 1px solid #444;
+
+        .banner-img:hover {
+            transform: scale(1.01);
         }
-        th {
-            background-color: #8b0000;
-            color: white;
+
+        h2 {
+            font-family: 'Georgia', serif;
+            color: #4a90e2;
+            border-bottom: 2px solid #233a54;
+            padding-bottom: 12px;
+            font-size: 2em;
+            margin-top: 40px;
         }
-        tr:hover {
-            background-color: #2a2a2a;
+
+        p {
+            line-height: 1.8;
+            color: #cbd5e0;
+            font-size: 1.1em;
+            text-align: justify;
         }
-        form {
-            display: flex;
-            flex-direction: column;
+
+        /* Grid Detalhado de Personagens */
+        .characters-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 25px;
         }
-        label {
-            margin-top: 10px;
-            font-weight: bold;
+
+        .character-card {
+            background-color: #1a2f44;
+            border: 1px solid #2d4a6b;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            transition: all 0.3s ease;
         }
-        input, textarea {
-            padding: 10px;
-            margin-top: 5px;
-            background-color: #333;
-            border: 1px solid #555;
-            color: white;
-            border-radius: 4px;
+
+        .character-card:hover {
+            border-color: #82b1ff;
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(130, 177, 255, 0.2);
         }
-        button {
-            margin-top: 15px;
-            padding: 10px;
-            background-color: #8b0000;
-            color: white;
-            border: none;
-            border-radius: 4px;
-            cursor: pointer;
-            font-weight: bold;
+
+        .character-card h3 {
+            color: #82b1ff;
+            margin-top: 0;
+            font-size: 1.4em;
+            border-bottom: 1px solid #2d4a6b;
+            padding-bottom: 5px;
         }
-        button:hover {
-            background-color: #ff0000;
+
+        .character-card p {
+            font-size: 1em;
+            color: #a0aec0;
+            line-height: 1.6;
         }
+
+        .highlight-box {
+            background: linear-gradient(135deg, #132230, #1a3a5c);
+            border-left: 5px solid #4a90e2;
+            padding: 20px;
+            margin: 30px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
         footer {
             text-align: center;
-            padding: 20px;
-            background-color: #000000;
-            color: #666;
-            margin-top: 40px;
-            font-size: 0.9em;
+            padding: 30px;
+            background-color: #0a1016;
+            color: #718096;
+            margin-top: 60px;
+            border-top: 2px solid #132230;
+            font-size: 0.95em;
         }
     </style>
 </head>
 <body>
 
     <header>
-        <h1>Resident Evil 4</h1>
-        <p>Sobrevivência é apenas o começo.</p>
+        <h1>God of War</h1>
+        <p>O Garoto, o Machado e o Crepúsculo dos Deuses Nórdicos</p>
     </header>
 
     <nav>
-        <a href="#sobre">Sobre o Jogo</a>
-        <a href="#personagens">Personagens</a>
-        <a href="#contato">Fale Conosco</a>
+        <a href="#sobre">A Jornada</a>
+        <a href="#imagem">Destaque Visual</a>
+        <a href="#personagens">Os Personagens</a>
     </nav>
 
     <div class="container">
         
         <section id="sobre">
-            <h2>Sobre o Jogo</h2>
-            <p><strong>Resident Evil 4</strong> é um dos jogos de Survival Horror mais aclamados de todos os tempos. Lançado originalmente em 2005 (e com um Remake incrível lançado recentemente), o jogo revolucionou a indústria com sua perspectiva de câmera sobre o ombro.</p>
-            <p>A história se passa seis anos após o desastre biológico em Raccoon City. O agente especial Leon S. Kennedy é enviado para resgatar a filha do presidente dos Estados Unidos, Ashley Graham, que foi sequestrada por um culto misterioso em uma vila isolada na Europa.</p>
+            <h2>A Jornada nos Reinos Nórdicos</h2>
+            <p>Deixando seu passado de vingança contra os Deuses do Olimpo para trás, <strong>Kratos</strong> agora vive no reino isolado de Midgard. Buscando isolamento e paz, ele encontrou uma nova vida, mas o descanso dura pouco. Após a morte de sua esposa, Faye, ele precisa cumprir seu último desejo: espalhar suas cinzas no pico mais alto de todos os reinos.</p>
+            
+            <div class="highlight-box">
+                <p style="margin: 0; font-style: italic;">"Não lamente. Seja melhor." – Uma saga profunda sobre paternidade, redenção e as amarras inevitáveis do destino.</p>
+            </div>
+            
+            <p>Para cumprir essa promessa, Kratos deve guiar e proteger seu jovem filho, <strong>Atreus</strong>. No caminho, pai e filho descobrem que os Deuses de Asgard — liderados pela paranoia de Odin e a fúria de Thor — monitoram cada passo deles, temendo o papel que o Fantasma de Esparta desempenhará no iminente <em>Ragnarök</em>.</p>
         </section>
 
-        <hr style="border: 1px solid #333; margin: 40px 0;">
+        <section id="imagem">
+            <h2>O Crepúsculo dos Deuses</h2>
+            <p>Abaixo, a representação visual imponente da jornada que desafia os nove reinos da mitologia nórdica:</p>
+            <div class="banner-container">
+                <img src="https://cdn2.unrealengine.com/god-of-war-ragnarok-1-3840x2160-bdca346f5c1f.jpg" alt="God of War Ragnarök Banner" class="banner-img">
+            </div>
+        </section>
 
         <section id="personagens">
             <h2>Personagens Principais</h2>
-            <table>
-                <thead>
-                    <tr>
-                        <th>Nome</th>
-                        <th>Função / Descrição</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td><strong>Leon S. Kennedy</strong></td>
-                        <td>Agente do governo americano enviado para resgatar Ashley.</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Ashley Graham</strong></td>
-                        <td>A filha do presidente que foi capturada pelo culto Los Iluminados.</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Ada Wong</strong></td>
-                        <td>Uma espiã misteriosa que trabalha nas sombras para seus próprios objetivos.</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Osmund Saddler</strong></td>
-                        <td>O líder supremo do culto e o principal vilão por trás do parasita Las Plagas.</td>
-                    </tr>
-                </tbody>
-            </table>
-        </section>
+            <p>Conheça as lendas e divindades que moldam o destino desta história:</p>
+            
+            <div class="characters-grid">
+                
+                <div class="character-card">
+                    <h3>Kratos</h3>
+                    <p>O ex-espartano e Deus da Guerra grego tenta controlar sua fúria ancestral para ser o pai que seu filho precisa. Armado com o Machado Leviatã e suas antigas Lâminas do Caos, ele enfrenta monstros e divindades para proteger sua nova família.</p>
+                </div>
 
-        <hr style="border: 1px solid #333; margin: 40px 0;">
+                <div class="character-card">
+                    <h3>Atreus</h3>
+                    <p>O jovem filho de Kratos que busca constantemente a aprovação do pai. Habilidoso com o arco e com o dom de entender línguas antigas, ele descobre ao longo da jornada sua verdadeira herança divina e seu nome de nascimento gigante: <em>Loki</em>.</p>
+                </div>
 
-        <section id="contato">
-            <h2>Entre em Contato</h2>
-            <p>Deixe sua mensagem para a nossa comunidade de sobreviventes!</p>
-            <form action="#" method="POST">
-                <label for="nome">Nome:</label>
-                <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+                <div class="character-card">
+                    <h3>Freya</h3>
+                    <p>Uma poderosa deusa Vanir, ex-esposa de Odin e antiga Rainha das Valquírias. Inicialmente uma mentora e aliada protetora de Kratos e Atreus, sua história toma rumos trágicos e cheios de rancor após a perda de seu amado filho, Baldur.</p>
+                </div>
 
-                <label for="email">E-mail:</label>
-                <input type="email" id="email" name="email" placeholder="seu.email@exemplo.com" required>
+                <div class="character-card">
+                    <h3>Mimir</h3>
+                    <p>Conhecido como o homem vivo mais inteligente e o "Deus do Conhecimento". Teve sua cabeça decepada por Kratos (a seu próprio pedido) para ser libertado da tortura de Odin. Ele serve como o guia intelectual, contando histórias fascinantes sobre a mitologia dos reinos presos à cintura de Kratos.</p>
+                </div>
 
-                <label for="mensagem">Mensagem:</label>
-                <textarea id="mensagem" name="mensagem" rows="5" placeholder="O que você acha do jogo?" required></textarea>
+                <div class="character-card">
+                    <h3>Thor</h3>
+                    <p>O temido Deus do Trovão de Asgard. Ele é retratado como um guerreiro massivo, implacável e destrutivo, fiel executor das ordens de seu pai, Odin. Ele empunha o lendário martelo Mjölnir e busca vingança contra Kratos pela morte de seus filhos.</p>
+                </div>
 
-                <button type="submit">Enviar Mensagem</button>
-            </form>
+                <div class="character-card">
+                    <h3>Odin</h3>
+                    <p>O Pai de Todos e rei de Asgard. Diferente das lendas comuns, ele opera nas sombras como um manipulador obsessivo, mestre dos disfarces e segredos, obcecado em controlar o Ragnarök e evitar o fim de seu reinado a qualquer custo.</p>
+                </div>
+
+            </div>
         </section>
 
     </div>
 
     <footer>
-        <p>&copy; 2026 - Fan Site de Resident Evil 4. Desenvolvido para fins educacionais.</p>
+        <p>&copy; 2026 - God of War Fan Portal. Desenvolvido com foco na estética nórdica e gélida.</p>
     </footer>
 
 </body>
